@@ -33,15 +33,24 @@ main_nav: true
 <hr>
 <!--- Currently, we do not have fully funded positions available for graduate students. --->
 
-<h3>Fully Funded PhD Position in Hydrology</h3>
+<h3>Fully Funded PhD Opportunity in Hydrology – Fall 2027</h3>
 
-We are recruiting a fully funded PhD student to join the Computational Hydrology Group at Montana State University. The successful candidate will conduct research in hydrologic modeling and forecasting, integrating process-based hydrologic modeling, machine learning, and large-domain simulations using high-performance computing.
- 
-The expected start date is Fall 2027. Interested applicants please apply by January 31, 2027, through the following link: [https://montana.qualtrics.com/jfe/form/SV_aeIK5rLj4M8LE2i](https://montana.qualtrics.com/jfe/form/SV_aeIK5rLj4M8LE2i).
- 
-- You are welcome to review our graduate program [admission requirements](https://www.montana.edu/international/admissions/admissiongraduate.html) before applying. 
+ We are excited to welcome a new PhD student to our Computational Hydrology Group at Montana State University! We are looking for a curious and motivated researcher who is eager to tackle challenging questions in hydrology and contribute to advancing water prediction capabilities.
+
+**Research Area**: Hydrologic modeling and forecasting, with an emphasis on integrating process-based hydrologic modeling, machine learning, and large-domain simulations using high-performance computing.
+
+**Qualifications**: 
+- Applicants should have completed a master's degree in hydrology, civil or environmental engineering, or a closely related field by the start of the PhD program.
+- Please review our graduate program [admission requirements](https://www.montana.edu/international/admissions/admissiongraduate.html) before applying. 
 - International applicants should ensure they meet the required [English proficiency](https://www.montana.edu/international/admissions/englishproficiencygraduate.html) before applying. 
 
+**How to Apply**: Interested applicants please submit your CV, undergraduate and master's transcripts, and a statement of research interests and motivation through the [online application form](https://montana.qualtrics.com/jfe/form/SV_aeIK5rLj4M8LE2i). Only shortlisted candidates will be contacted for an interview.
+
+**Application Deadline**: January 31, 2027
+
+**Expected Start Date**: Fall 2027
+
+If you are excited about hydrology, enjoy exploring new ideas, and want to contribute to addressing real-world water challenges, we would love to hear from you!
 
 <!-- 
 <hr>
