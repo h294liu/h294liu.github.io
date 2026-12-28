@@ -10,6 +10,11 @@ social:
 - title: envelope #use for email address
   url: "mailto:zhentao5@ualberta.ca"
 education:
+- school: Montana State University
+  location: USA
+  program: Civil Engineering
+  degree: Visiting PhD student
+  year: September 2026 - present
 - school: University of Alberta
   location: Canada
   program: Water Resources Engineering

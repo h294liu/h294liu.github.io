@@ -60,7 +60,7 @@ main_nav: true
 <div class="contact-container">
     <div class="contact-address">
         <h3>Address</h3>
-        <p>Cobleigh Hall 206</p>
+        <p>Cobleigh Hall 219</p>
         <p>Bozeman MT 59717</p>
     </div>
     

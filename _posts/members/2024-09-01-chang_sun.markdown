@@ -9,6 +9,11 @@ social:
 - title: envelope #use for email address
   url: "mailto:csun15@ualberta.ca"
 education:
+- school: University of Calgary
+  location: Canada
+  program: Civil Engineering
+  degree: Visiting PhD student
+  year: September 2026 - present
 - school: University of Alberta
   location: Canada
   program: Water Resources Engineering

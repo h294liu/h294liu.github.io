@@ -28,7 +28,7 @@ appointments:
 - position: Assistant Professor
   employer: Montana State University
   location: USA
-  period: 2026- 
+  period: 2026 - present
 - position: Assistant Professor
   employer: University of Alberta
   location: Canada
@@ -38,11 +38,11 @@ affiliations:
 - position: Adjunct Professor
   employer: University of Alberta
   location: Canada
-  period: 2026-
+  period: 2026 - present
 - position: Adjunct Professor
   employer: Université de Sherbrooke
   location: Canada
-  period: 2025-
+  period: 2025 - present
 postdoc:
 - position: Postdoctoral Fellow
   employer: University of Saskatchewan
