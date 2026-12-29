@@ -4,7 +4,7 @@ title: Gallery
 permalink: /gallery/
 main_nav: true
 fun_photos:
-  - image: "2026-12-08_hongli_AGU.jpg"
+  - image: "2026-12-08_hongli_AGU.JPG"
     description: "Hongli at AGU 2026 (Dec 8)"
   - image: "2026-08-27_group.jpg"
     description: "Our team in Fall 2026"
